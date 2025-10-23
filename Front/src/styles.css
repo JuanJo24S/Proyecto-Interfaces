@@ -1,0 +1,46 @@
+/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+html {
+  @apply bg-green-50;
+}
+
+/* Router margin */
+
+.router-margin {
+  margin: 0 10%;
+}
+
+
+/* Global configurations */
+.bg-main {
+  @apply bg-[#49981C];
+}
+
+.bg-danger {
+  @apply bg-red-500;
+}
+
+.bg-secondary {
+  @apply bg-green-500;
+}
+
+.btn-primary {
+  @apply rounded-lg bg-green-500 px-[2vw] max-h-[50px] hover:cursor-pointer;
+}
+
+section {
+  @apply bg-white p-3 rounded-xl border border-gray-300;
+}
+
+
+
+/* Cursor styles */
+button {
+  @apply hover:cursor-pointer;
+}
+
+input {
+  @apply hover:cursor-text;
+}
+
